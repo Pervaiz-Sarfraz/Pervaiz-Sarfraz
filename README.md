@@ -1,23 +1,35 @@
-<h1> Hi there! <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 40px> </h1>
+<h1> Muhammad Pervaiz <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 40px> </h1>
 <p align='center'>
 <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=25&center=true&vCenter=true&width=433&height=75&lines=I'm+Pervaiz+Sarfraz;Software+Engineer;Fullstack+Developer;">
 </p>
+
+### Full Stack Software Engineer | MERN, Next.js & AI Applications
 	<img src="https://komarev.com/ghpvc/?username=Pervaiz-Sarfraz&label=Profile%20views&color=0047AB&style=plastic?" alt="7oSkaaa" height=25px, width=160px/> 
 
 <img align="right" src="https://media.giphy.com/media/QvpqTCiEcwtvx6wwJK/giphy.gif" width="270" height="270" frameBorder="0" class="giphy-embed" allowFullScreen></img>
 
+### About Me
 
-- 🌱 I’m currently learning **Backend Development**
+I am a Full Stack Software Engineer with 4+ years of experience building web applications, backend services, REST APIs, and AI-powered solutions.
 
-- 👨‍💻 Explore my projects at [pervaizsarfraz.netlify.app](https://pervaizsarfraz.netlify.app)
+I specialize in developing scalable applications using React.js, Next.js, Node.js, and modern database technologies. I also work on integrating LLM APIs, intelligent automation, and third-party services into practical software products.
 
-- 💬 Ask me about **React,Svelte,Django, Express Js, Node.js**
+### What I Do
 
-- 📫 Reach me at **pervaizsarfraz155@gmail.com**
+- Build scalable full-stack web applications.
+- Design and develop backend services and REST APIs.
+- Integrate third-party platforms and external services.
+- Develop AI-powered applications using LLM APIs.
+- Optimize application performance and maintainable codebases.
+- Build responsive interfaces and production-ready features.
 
+### Connect With Me
 
+- Portfolio: [pervaizsarfraz.netlify.app](https://pervaizsarfraz.netlify.app/)
+- LinkedIn: [Muhammad Pervaiz](https://www.linkedin.com/in/muhammad-pervaiz-157888168/)
+- Email: [pervaizsarafraz155@gmail.com](mailto:pervaizsarafraz155@gmail.com)
+- GitHub: [Pervaiz-Sarafraz](https://github.com/Pervaiz-Sarafraz)
 
-### Connect with me 🔗 :
 <a href="https://github.com/pervaizsarfraz/">
 <img src="https://img.shields.io/badge/Github-211F1F?style=for-the-badge&logo=GitHub&logoColor=ffffff"></a> 
 <a href="https://www.linkedin.com/in/muhammad-pervaiz-157888168/">
@@ -32,9 +44,34 @@
 <br>
 <br>
 
+## Technical Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width=32px>
 
-## Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width=32px>
+**Frontend**
 
+- React.js, Next.js, JavaScript (ES6+), TypeScript
+- HTML5, CSS3, Tailwind CSS
+
+**Backend**
+
+- Node.js, Express.js
+- REST APIs, WebSockets, JWT Authentication
+
+**Databases**
+
+- MongoDB, PostgreSQL, MySQL, Redis
+
+**AI & Integrations**
+
+- OpenAI APIs, LLM Integrations, RAG
+- AI Agents, Function Calling
+- Microsoft Graph, Google Calendar APIs
+
+**Tools & Infrastructure**
+
+- Git, GitHub, Docker, Jenkins
+- AWS, Postman, Jest
+
+### Technology Badges
 <!-- Programming Languages -->
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
@@ -107,22 +144,29 @@
   <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
 </a>
 
+### Featured Engineering Projects
+
+I work on full-stack applications, AI integrations, automation systems, and developer-focused products.
+
+Explore my repositories to see implementation details, architecture, and source code.
 
 ![snake gif](https://github.com/TekyaygilFethi/TekyaygilFethi/blob/output/github-contribution-grid-snake.svg)
 
-## Github Stats &nbsp;📊
+## GitHub Stats
 <br>
 <p align='center'>
 <img src="https://github-readme-stats.vercel.app/api?username=Pervaiz-Sarfraz&show_icons=true&theme=github_dark">
 </p>
 <hr>
 
-## Most Used Languages 📚
+## Most Used Languages
 <br>
 <p align='center'>
 <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Pervaiz-Sarfraz&theme=dark&hide_border=true&no-bg=true&no-frame=true&langs_count=10">
 </p>
 
-Credit: [Pervaiz Sarfraz](https://github.com/Pervaiz-Sarfraz)
+*Building useful software through clean engineering, continuous improvement, and practical AI integration.*
 
-Last Edited on: 26/04/2025
+Credit: [Pervaiz Sarfraz](https://github.com/Pervaiz-Sarafraz)
+
+Last updated: December 9, 2026
