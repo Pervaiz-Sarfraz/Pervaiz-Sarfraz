@@ -1,12 +1,6 @@
-<h1> Muhammad Pervaiz <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 40px> </h1>
-<p align='center'>
-<img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=25&center=true&vCenter=true&width=433&height=75&lines=I'm+Pervaiz+Sarfraz;Software+Engineer;Fullstack+Developer;">
-</p>
+<h1> Muhammad Pervaiz </h1>
 
 ### Full Stack Software Engineer | MERN, Next.js & AI Applications
-	<img src="https://komarev.com/ghpvc/?username=Pervaiz-Sarfraz&label=Profile%20views&color=0047AB&style=plastic?" alt="7oSkaaa" height=25px, width=160px/> 
-
-<img align="right" src="https://media.giphy.com/media/QvpqTCiEcwtvx6wwJK/giphy.gif" width="270" height="270" frameBorder="0" class="giphy-embed" allowFullScreen></img>
 
 ### About Me
 
@@ -44,7 +38,7 @@ I specialize in developing scalable applications using React.js, Next.js, Node.j
 <br>
 <br>
 
-## Technical Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width=32px>
+## Technical Skills
 
 **Frontend**
 
@@ -149,15 +143,6 @@ I specialize in developing scalable applications using React.js, Next.js, Node.j
 I work on full-stack applications, AI integrations, automation systems, and developer-focused products.
 
 Explore my repositories to see implementation details, architecture, and source code.
-
-![snake gif](https://github.com/TekyaygilFethi/TekyaygilFethi/blob/output/github-contribution-grid-snake.svg)
-
-## GitHub Stats
-<br>
-<p align='center'>
-<img src="https://github-readme-stats.vercel.app/api?username=Pervaiz-Sarfraz&show_icons=true&theme=github_dark">
-</p>
-<hr>
 
 ## Most Used Languages
 <br>
